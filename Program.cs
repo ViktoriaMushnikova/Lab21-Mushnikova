@@ -100,3 +100,20 @@ Console.WriteLine(">>> Итоговый список дел <<<");
 Console.WriteLine();
 Console.WriteLine($"Количество задач: {tasks.Count}");
 PrintTasks(tasks);
+
+Console.WriteLine("Самостоятельное задание. Вариант 1");
+Console.Write("Введите название задачи для подсчёта совпадений: ");
+string countTitle = Console.ReadLine();
+int CountTask(List<string> tasks, string title)
+{
+    int count = 0;
+    foreach (string task in tasks)
+    {
+        if (task == title)
+        {
+            count++;
+        }
+    }
+    return count;
+}
+Console.WriteLine($"Количество совпадений: {CountTask(tasks, countTitle)}");
